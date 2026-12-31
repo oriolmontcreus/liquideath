@@ -60,7 +60,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-[Oriol Mont Creus](https://bento.me/omont-dev) - <omcdev9@gmail.com>
+[Oriol Mont Creus](https://omont.dev) - <omcdev9@gmail.com>
 
 ---
 
